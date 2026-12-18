@@ -11,7 +11,11 @@ Application de répartition pour le forum des métiers
 - Done !
 
 ### V3
-- simplifier le déploiment au maximum (script/sauvgarde auto de la bd ...)
+- Done
+
+### V4
+- Supprimer un métier (/!\ au élève qui aurait choisie ce métier)
+- Ajouter une validation pour la page de voeux
 
 ## Fonctionnalités présentes
 - Création d'élève

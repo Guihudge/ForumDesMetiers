@@ -28,7 +28,7 @@ class MakeWish(FlaskForm):
     third = SelectField("3e vœux:")
     fourth = SelectField("4e vœux:")
     fifth = SelectField("5e vœux:")
-    submit = SubmitField('Valider')
+    submit = SubmitField('Enregistrer')
 
     def validate(self, extra_validators):
         if not super().validate():
